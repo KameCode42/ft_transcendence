@@ -1,0 +1,15 @@
+# Git
+.git/
+.gitignore
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db

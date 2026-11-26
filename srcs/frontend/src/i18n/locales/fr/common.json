@@ -1,0 +1,701 @@
+{
+  "actions": {
+    "cancel": "Annuler",
+    "change": "Changer",
+    "close": "Fermer",
+    "continue": "Continuer",
+    "delete": "Supprimer",
+    "language": "Langue",
+    "loading": "Chargement...",
+    "modify": "Modifier",
+    "ok": "OK",
+    "options": "Options",
+    "save": "Enregistrer",
+    "saving": "Enregistrement...",
+    "searching": "Recherche…",
+    "back": "Retour"
+  },
+  "auth": {
+    "changePassword": "Changer le mot de passe",
+    "confirmNewPassword": "Confirmer le nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "continueWithGoogle": "Continuer avec Google",
+    "createAccount": "Créer mon compte",
+    "creating": "Création...",
+    "errors": {
+      "csrfInit": "Impossible d'initialiser la protection CSRF.",
+      "googleEmailExists": "Un compte existe déjà avec cet email. Connectez-vous avec votre mot de passe.",
+      "googleFailed": "La connexion avec Google a échoué. Veuillez réessayer.",
+      "googleAccountExists": "Un compte Google est déjà associé à cette adresse email.",
+      "invalid_credentials": "Identifiants invalides.",
+      "logoutFailed": "Impossible de se déconnecter.",
+      "not_authenticated": "Utilisateur non authentifié.",
+      "passwordValidationFailed": "Le nouveau mot de passe ne respecte pas les règles de sécurité.",
+      "password_incorrect": "Le mot de passe actuel est incorrect.",
+      "password_mismatch": "Les deux nouveaux mots de passe ne correspondent pas.",
+      "password_too_short": "Le nouveau mot de passe est trop court.",
+      "password_too_common": "Le nouveau mot de passe est trop courant.",
+      "password_entirely_numeric": "Le nouveau mot de passe ne peut pas être uniquement numérique.",
+      "password_too_similar": "Le nouveau mot de passe est trop similaire à vos informations personnelles."
+    },
+    "logginIn": "Connexion…",
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "loginSubtitle": "Connectez-vous pour retrouver vos voyages",
+    "newPassword": "Nouveau mot de passe",
+    "noAccount": "Pas encore de compte ?",
+    "oldPassword": "Mot de passe actuel",
+    "password": "Mot de passe",
+    "username": "Pseudo",
+    "welcomeBack": "Bon retour"
+  },
+  "chat": {
+    "title": "Discussion",
+    "loading": "Chargement des messages…",
+    "formerParticipant": "Ancien participant",
+    "unreadMessages": "Messages non lus",
+    "unreadSeparator": "NON LUS",
+    "unreadCount_one": "{{count}} non lu",
+    "unreadCount_other": "{{count}} non lus",
+    "placeholder": "Écrire un message…",
+    "sending": "Envoi…",
+    "send": "Envoyer",
+    "system": {
+      "participant_joined": "{{name}} a rejoint le voyage.",
+      "participant_left": "{{name}} a quitté le voyage.",
+      "travel_created": "{{name}} a créé le voyage « {{title}} ».",
+      "travel_updated": "{{name}} a modifié les informations du voyage.",
+      "step_created": "{{name}} a ajouté l'étape {{place}}.",
+      "step_updated": "{{name}} a modifié l'étape {{place}}.",
+      "step_deleted": "{{name}} a supprimé l'étape {{place}}.",
+      "idea_created": "{{name}} a proposé l'idée « {{title}} ».",
+      "idea_updated": "{{name}} a modifié l'idée « {{title}} ».",
+      "idea_deleted": "{{name}} a supprimé l'idée « {{title}} ».",
+      "idea_chosen": "{{name}} a choisi l'hébergement « {{title}} »."
+    },
+    "errors": {
+      "loadFailed": "Impossible de charger les messages.",
+      "markReadFailed": "Impossible de marquer les messages comme lus.",
+      "unreadCountFailed": "Impossible de récupérer le nombre de messages non lus.",
+      "travel_chat_access_denied": "Vous n'avez pas accès à ce voyage.",
+      "system_message_has_author": "Un message système ne peut pas avoir d'auteur.",
+      "message_author_required": "Un message doit avoir un auteur.",
+      "message_author_not_member": "L'auteur doit être membre du voyage.",
+      "system_key_required": "Un message système doit avoir une clé système.",
+      "system_key_forbidden": "Seul un message système peut avoir une clé système.",
+      "message_body_required": "Un message doit contenir du texte.",
+      "message_step_idea_conflict": "Un message peut être lié à une étape ou à une idée, mais pas aux deux.",
+      "step_not_in_message_travel": "Cette étape n'appartient pas au voyage du message.",
+      "idea_not_in_message_travel": "Cette idée n'appartient pas au voyage du message.",
+      "message_empty": "Le message ne peut pas être vide.",
+      "message_too_long": "Le message ne peut pas dépasser 2 000 caractères."
+    }
+  },
+  "errors": {
+    "csrfMissing": "Jeton CSRF introuvable.",
+    "generic": "Une erreur est survenue.",
+    "invalidTravelId": "Identifiant de voyage invalide.",
+    "invalidResponse": "Réponse serveur invalide.",
+    "mapbox": "Erreur Mapbox",
+    "server": "Erreur serveur.",
+    "serverWithStatus": "Erreur serveur ({{status}} {{statusText}})",
+    "unexpected": "Une erreur est survenue.",
+    "end_not_after_start": "La date de fin doit être après la date de début.",
+    "not_found": "Ressource introuvable.",
+    "network": "Impossible de joindre le serveur. Vérifie ta connexion et réessaie."
+  },
+  "friendship": {
+    "accept": "Accepter",
+    "decline": "Refuser",
+    "errors": {
+      "cannot_accept_own_request": "Vous ne pouvez pas accepter votre propre demande d'amitié.",
+      "cannot_friend_yourself": "Vous ne pouvez pas vous envoyer une demande d'amitié.",
+      "friendship_not_found": "Amitié introuvable.",
+      "loadFailed": "Impossible de charger votre liste d'amis.",
+      "requestsLoadFailed": "Impossible de récupérer les demandes d'amis.",
+      "missingRequestId": "Identifiant de la demande manquant.",
+      "noUserSelected": "Aucun utilisateur sélectionné.",
+      "not_friendship_participant": "Vous ne faites pas partie de cette amitié.",
+      "not_friend_request_participant": "Vous ne participez pas à cette demande d'amitié.",
+      "relationship_exists": "Une amitié ou une demande d'amitié existe déjà avec cet utilisateur.",
+      "friend_request_not_found": "Demande d'amitié introuvable.",
+      "user_not_found": "Utilisateur introuvable."
+    },
+    "myFriends": "Mes amis · {{count}}",
+    "noFriends": "Vous n'avez pas encore d'amis.",
+    "noRequests": "Aucune demande d'amitié en attente.",
+    "noUsersFound": "Aucun utilisateur trouvé.",
+    "receivedRequests": "Demandes reçues",
+    "remove": "Retirer",
+    "removeTitle": "Retirer {{username}} de vos amis ?",
+    "removing": "Suppression…",
+    "requestSent": "Demande d'amitié envoyée.",
+    "search": "Rechercher",
+    "searchPlaceholder": "Ajouter un ami · pseudo",
+    "sending": "Envoi…",
+    "sendRequest": "Envoyer une demande",
+    "title": "Amis",
+    "offline": "Hors ligne",
+    "online": "En ligne"
+  },
+  "idea": {
+    "addVote": "Ajouter mon vote",
+    "choose": "Choisir",
+    "chooseLodging": "Choisir cet hébergement",
+    "chosenLodging": "Hébergement choisi",
+    "editIdea": "Modifier l'idée",
+    "errors": {
+      "createFailed": "Impossible de créer l'idée.",
+      "dateRequired": "Choisis une date pour cette idée.",
+      "departureBeforeArrival": "La date de départ doit être après la date d'arrivée.",
+      "editFailed": "Impossible de modifier l'idée.",
+      "invalidTravelId": "Identifiant de voyage invalide.",
+      "loadFailed": "Impossible de charger les idées.",
+      "lodgingDatesRequired": "Les dates d'arrivée et de départ sont obligatoires.",
+      "markSeenFailed": "Impossible de marquer les idées comme vues.",
+      "notFound": "Idée introuvable.",
+      "stepRequired": "Choisis une étape pour cette idée.",
+      "titleRequired": "Le titre est obligatoire.",
+      "unseenCountFailed": "Impossible de récupérer le nombre de nouvelles idées.",
+      "voteNotFound": "État du vote introuvable.",
+      "voteRefreshFailed": "La modification de ton vote a été enregistrée, mais le compteur n'a pas pu être actualisé. Recharge la page pour le synchroniser.",
+      "step_not_in_travel": "Cette étape n'appartient pas au voyage de l'idée.",
+      "dates_outside_step": "Les dates de l'idée doivent être comprises dans les dates de l'étape sélectionnée.",
+      "price_only_for_lodging": "Seul un hébergement peut avoir un prix par nuit.",
+      "invalid_chosen_idea": "Seul un hébergement placé sur une étape peut être choisi.",
+      "dates_must_be_together": "Les dates de début et de fin doivent être renseignées ensemble.",
+      "pool_idea_has_dates": "Une idée dans le pool ne peut pas avoir de dates.",
+      "single_day_only": "Une idée autre qu'un hébergement ne peut durer qu'une seule journée.",
+      "lodging_dates_required": "Un hébergement doit obligatoirement avoir des dates.",
+      "placed_idea_dates_required": "Une idée placée sur une étape doit avoir des dates.",
+      "lodging_before_travel": "L'hébergement ne peut pas commencer avant le début du voyage.",
+      "lodging_after_travel": "L'hébergement ne peut pas se terminer après la fin du voyage.",
+      "lodging_min_one_night": "Un hébergement doit durer au moins une nuit.",
+      "lodging_overlap": "Un hébergement est déjà choisi sur cette étape pour des dates qui chevauchent celles-ci.",
+      "reaction_already_exists": "Vous avez déjà voté pour cette idée."
+    },
+    "filters": {
+      "allSteps": "Toutes",
+      "allTypes": "Tous",
+      "noStep": "Sans étape"
+    },
+    "form": {
+      "arrival": "Arrivée",
+      "arrivalDate": "Date d'arrivée",
+      "chooseDates": "Choisir les dates",
+      "chooseStep": "Choisir une étape",
+      "date": "Date",
+      "departure": "Départ",
+      "departureDate": "Date de départ",
+      "link": "Lien",
+      "name": "Nom",
+      "note": "Note",
+      "openCalendar": "Ouvrir le calendrier",
+      "pricePerNight": "Prix par nuit",
+      "step": "Étape",
+      "type": "Type"
+    },
+    "options": "Options de l'idée",
+    "page": {
+      "empty": "Aucune idée pour ce voyage.",
+      "noMatch": "Aucune idée ne correspond aux filtres sélectionnés."
+    },
+    "pinIdea": "Épingler une idée",
+    "place": "Placer",
+    "placeIdea": "Placer l'idée",
+    "pool": "Pool général",
+    "removeVote": "Retirer mon vote",
+    "trashedStep": "Cette idée est liée à une étape à la corbeille. Restaure cette étape ou replace l'idée sur une étape active avant de la modifier.",
+    "types": {
+      "accommodation": "Hébergement",
+      "activity": "Activité",
+      "restaurant": "Restaurant",
+      "sightseeing": "À voir"
+    },
+    "unknownProposer": "Inconnu",
+    "viewStep": "Voir l'étape"
+  },
+  "legal": {
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "back": "Retour",
+    "lastUpdated": "Dernière mise à jour : 31 octobre 2026",
+    "privacyPage": {
+      "intro": "Cette politique explique quelles données Peripl (https://peripl.app) traite, pourquoi, qui peut les voir et quels sont vos droits.",
+      "sections": [
+        {
+          "title": "1. Qui sommes-nous",
+          "paragraphs": [
+            "Peripl est un projet étudiant réalisé dans le cadre du cursus de l'école 42. Le service est gratuit et non commercial.",
+            "Pour toute question concernant vos données :"
+          ],
+          "items": [
+            "lefur.david@bluewin.ch",
+            "charlotte.pasquier@bluewin.ch",
+            "sylvain.dubois25@hotmail.fr",
+            "sebastien.cuthbert@gmail.com"
+          ]
+        },
+        {
+          "title": "2. Données que vous nous fournissez",
+          "items": [
+            "Compte : nom d'utilisateur, prénom, nom, adresse email et mot de passe. Le mot de passe est stocké sous forme hachée, jamais en clair.",
+            "Connexion avec Google (si vous la choisissez) : Google nous transmet votre adresse email vérifiée, votre prénom et votre nom. Nous n'avons jamais accès à votre mot de passe Google.",
+            "Photo de profil : facultative, 5 Mo maximum.",
+            "Voyages et étapes : titre, dates, lieux et leurs coordonnées géographiques.",
+            "Idées : titre, type (restaurant, hébergement, activité, visite), lieu, note, lien, prix par nuit et dates, ainsi que vos coups de cœur et les hébergements choisis.",
+            "Discussion : les messages que vous envoyez dans le chat d'un voyage (2000 caractères maximum).",
+            "Dépenses : montant, catégorie, libellé, date de paiement, payeur et répartition des parts entre participants. Un participant peut enregistrer une dépense payée par un autre participant.",
+            "Amis : vos demandes d'ami et votre liste d'amis.",
+            "Clé d'API : uniquement si vous en générez une pour utiliser l'API publique."
+          ]
+        },
+        {
+          "title": "3. Données collectées automatiquement",
+          "items": [
+            "Votre statut en ligne, affiché aux autres utilisateurs.",
+            "Les dates de création et de modification de vos contenus, et la date de votre dernière visite dans le chat d'un voyage (pour afficher les messages non lus).",
+            "Votre adresse IP : utilisée temporairement pour limiter le nombre de requêtes et protéger le service contre les abus. Elle peut aussi apparaître dans les journaux techniques du serveur."
+          ]
+        },
+        {
+          "title": "4. Pourquoi nous utilisons ces données",
+          "paragraphs": [
+            "Uniquement pour faire fonctionner Peripl : créer et sécuriser votre compte, organiser vos voyages avec les autres participants, afficher la carte et les trajets, calculer les soldes des dépenses et protéger le service.",
+            "Nous ne vendons pas vos données, nous n'affichons aucune publicité et nous n'utilisons aucun outil de mesure d'audience."
+          ]
+        },
+        {
+          "title": "5. Qui peut voir vos données",
+          "items": [
+            "Les participants d'un voyage voient tout son contenu : étapes, idées, coups de cœur, messages, dépenses et soldes.",
+            "Vos amis, les participants de vos voyages et toute personne qui vous recherche avec une partie de votre nom d'utilisateur voient votre nom d'utilisateur, votre prénom, votre nom, votre adresse email, votre photo de profil et votre statut en ligne.",
+            "Toute personne disposant d'un compte et du lien d'invitation d'un voyage peut le rejoindre et accéder à son contenu.",
+            "Votre arrivée dans un voyage et votre départ sont annoncés automatiquement dans la discussion."
+          ]
+        },
+        {
+          "title": "6. Services tiers",
+          "paragraphs": [
+            "Peripl fait appel à deux services tiers, et à aucun autre :"
+          ],
+          "items": [
+            "Mapbox : affichage de la carte, recherche de lieux et calcul des trajets. Le texte saisi dans la recherche de lieux et les coordonnées des étapes sont envoyés à Mapbox directement depuis votre navigateur, qui reçoit donc aussi votre adresse IP. Politique de Mapbox : https://www.mapbox.com/legal/privacy",
+            "Google : uniquement si vous choisissez « Continuer avec Google ». Politique de Google : https://policies.google.com/privacy"
+          ]
+        },
+        {
+          "title": "7. Cookies et stockage local",
+          "paragraphs": [
+            "Peripl utilise uniquement des éléments strictement nécessaires à son fonctionnement. C'est pourquoi aucun bandeau de consentement n'est affiché."
+          ],
+          "items": [
+            "sessionid : cookie qui vous garde connecté, inaccessible au JavaScript.",
+            "csrftoken : cookie de sécurité qui protège contre les requêtes frauduleuses.",
+            "lang : votre langue préférée, enregistrée dans le stockage local du navigateur.",
+            "peripl-user : une copie de votre profil dans le stockage local pour un affichage rapide, effacée à la déconnexion.",
+            "Cache hors ligne : une copie des voyages que vous avez consultés (étapes, idées et autres données du voyage), conservée dans le navigateur pour rester lisible sans connexion, effacée à la déconnexion."
+          ]
+        },
+        {
+          "title": "8. Sécurité",
+          "paragraphs": [
+            "Les échanges sont chiffrés (HTTPS). Les mots de passe sont hachés, le cookie de session est inaccessible aux scripts, les requêtes sensibles sont protégées contre la falsification (CSRF) et le nombre de requêtes est limité pour freiner les abus."
+          ]
+        },
+        {
+          "title": "9. Durée de conservation",
+          "items": [
+            "Vos données sont conservées tant que votre compte existe.",
+            "Si vous quittez un voyage, ce que vous y avez ajouté (idées, messages, dépenses) reste visible des autres participants.",
+            "Les dépenses dont vous êtes payeur ou débiteur restent nécessaires au calcul des soldes des autres participants et sont conservées tant que le voyage existe.",
+            "Si votre compte est supprimé, vos messages restent dans la discussion, sans nom d'auteur."
+          ]
+        },
+        {
+          "title": "10. Vos droits",
+          "paragraphs": [
+            "Conformément à la loi fédérale suisse sur la protection des données (nLPD) et, le cas échéant, au RGPD, vous pouvez accéder à vos données, les rectifier, les supprimer, en obtenir une copie ou vous opposer à leur traitement.",
+            "Vous pouvez modifier vous-même votre nom d'utilisateur, votre prénom, votre nom, votre adresse email, votre photo et votre mot de passe depuis votre profil.",
+            "La suppression du compte n'est pas encore disponible dans l'application : écrivez à lefur.david@bluewin.ch depuis l'adresse email de votre compte. Nous traitons chaque demande dans un délai d'un mois.",
+            "Si vous estimez que vos droits ne sont pas respectés, vous pouvez vous adresser au Préposé fédéral à la protection des données et à la transparence (PFPDT) ou à l'autorité de protection des données de votre pays."
+          ]
+        },
+        {
+          "title": "11. Modifications",
+          "paragraphs": [
+            "Cette politique peut évoluer avec l'application. La date de la dernière mise à jour figure en haut de cette page."
+          ]
+        }
+      ]
+    },
+    "termsPage": {
+      "intro": "En créant un compte ou en utilisant Peripl (https://peripl.app), vous acceptez les présentes conditions.",
+      "sections": [
+        {
+          "title": "1. Le service",
+          "paragraphs": [
+            "Peripl est une application gratuite de planification de voyages en groupe, réalisée comme projet étudiant de l'école 42. Elle permet de créer un voyage, d'y inviter des participants, de placer des étapes sur une carte, de proposer des idées (restaurants, hébergements, activités, visites), d'y réagir, de choisir les hébergements, de discuter et de partager les dépenses.",
+            "Le service est fourni tel quel, sans garantie de disponibilité. Il peut être modifié, interrompu ou arrêté à tout moment."
+          ]
+        },
+        {
+          "title": "2. Votre compte",
+          "items": [
+            "Vous pouvez vous inscrire avec une adresse email et un mot de passe, ou avec votre compte Google.",
+            "Vous fournissez des informations exactes et gardez votre mot de passe confidentiel.",
+            "Vous êtes responsable de l'activité réalisée depuis votre compte et avec votre clé d'API."
+          ]
+        },
+        {
+          "title": "3. Voyages et invitations",
+          "items": [
+            "Toute personne ayant un compte et le lien d'invitation d'un voyage peut le rejoindre : partagez ce lien uniquement avec les personnes concernées.",
+            "Tous les participants voient le contenu du voyage et peuvent y contribuer.",
+            "Si vous quittez un voyage, vos contributions restent visibles des autres participants."
+          ]
+        },
+        {
+          "title": "4. Dépenses",
+          "items": [
+            "Les dépenses servent à suivre qui a payé quoi et à calculer les soldes et les remboursements entre participants.",
+            "Un participant peut enregistrer une dépense au nom d'un autre : vérifiez les montants et les parts.",
+            "Après avoir quitté un voyage, vous ne pouvez plus en modifier les dépenses, mais vos parts restent comptées dans les soldes.",
+            "Peripl n'effectue aucun paiement : les soldes sont indicatifs et les remboursements se règlent entre vous."
+          ]
+        },
+        {
+          "title": "5. Votre contenu",
+          "paragraphs": [
+            "Vous restez propriétaire de ce que vous publiez (idées, messages, photo, etc.) et vous en êtes responsable. Vous nous autorisez uniquement à l'héberger et à l'afficher aux personnes concernées pour faire fonctionner le service.",
+            "Il est interdit de publier un contenu illégal, haineux, violent, à caractère sexuel, diffamatoire ou portant atteinte aux droits d'autrui, ainsi que du spam. Nous pouvons retirer un tel contenu."
+          ]
+        },
+        {
+          "title": "6. Utilisation acceptable et API",
+          "items": [
+            "N'essayez pas d'accéder aux comptes ou aux voyages d'autres personnes, ni de contourner les mesures de sécurité.",
+            "Ne surchargez pas le service et n'en extrayez pas les données de manière automatisée en dehors de l'API publique.",
+            "L'API publique (voyages, étapes, idées, dépenses) s'utilise avec une clé personnelle et est limitée à 100 requêtes par minute. Sa documentation est disponible sur https://peripl.app/api/docs/."
+          ]
+        },
+        {
+          "title": "7. Informations indicatives",
+          "paragraphs": [
+            "Les distances et durées de trajet sont calculées par Mapbox et restent indicatives. Les prix, liens et informations des idées sont saisis par les utilisateurs. Peripl ne réserve rien : vérifiez toujours les informations avant votre départ."
+          ]
+        },
+        {
+          "title": "8. Suspension et fin d'utilisation",
+          "paragraphs": [
+            "Nous pouvons suspendre ou supprimer un compte qui ne respecte pas ces conditions. Vous pouvez arrêter d'utiliser Peripl à tout moment et demander la suppression de votre compte à lefur.david@bluewin.ch."
+          ]
+        },
+        {
+          "title": "9. Responsabilité",
+          "paragraphs": [
+            "Dans les limites permises par la loi, Peripl, projet étudiant non commercial, ne peut être tenu responsable des pertes de données, des interruptions du service, ni des décisions prises sur la base des informations affichées."
+          ]
+        },
+        {
+          "title": "10. Données personnelles",
+          "paragraphs": [
+            "Le traitement de vos données est décrit dans la Politique de confidentialité."
+          ]
+        },
+        {
+          "title": "11. Modifications, droit applicable et contact",
+          "paragraphs": [
+            "Ces conditions peuvent évoluer ; la date de la dernière mise à jour figure en haut de cette page. Elles sont soumises au droit suisse."
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "offline": "Carte indisponible hors ligne",
+    "searchOffline": "Recherche indisponible hors ligne",
+    "searchFailed": "Recherche de lieux indisponible, réessaie plus tard"
+  },
+  "nav": {
+    "account": "Mon compte",
+    "assistant": "Assistant IA",
+    "chat": "Discussion",
+    "expenses": "Dépenses",
+    "home": "Accueil",
+    "ideas": "Idées",
+    "itinerary": "Itinéraire",
+    "main": "Navigation principale",
+    "profile": "Profil",
+    "trip": "Navigation du voyage",
+    "trips": "Mes voyages",
+    "tripsShort": "Voyages"
+  },
+  "notifications": {
+    "title": "Pendant ton absence",
+    "allCaughtUp": "Rien de nouveau, tu es à jour",
+    "messages_one": "{{count}} nouveau message",
+    "messages_other": "{{count}} nouveaux messages",
+    "ideas_one": "{{count}} nouvelle idée",
+    "ideas_other": "{{count}} nouvelles idées",
+    "invitation": "Tu es invité·e à {{title}}",
+    "friendRequest": "{{name}} veut être ton ami·e"
+  },
+  "profile": {
+    "alreadyAccount": "Déjà un compte ?",
+    "changeAvatar": "Changer l'avatar",
+    "createdAt": "Compte créé le :",
+    "editProfile": "Modifier le profil",
+    "email": "Email",
+    "errors": {
+      "email": {
+        "unique": "Cette adresse e-mail est déjà utilisée.",
+        "max_length": "L'adresse e-mail ne peut pas dépasser 254 caractères.",
+        "invalid": "Saisissez une adresse e-mail valide."
+      },
+      "first_name": {
+        "max_length": "Le prénom ne peut pas dépasser 150 caractères."
+      },
+      "last_name": {
+        "max_length": "Le nom ne peut pas dépasser 150 caractères."
+      },
+      "profile_picture": {
+        "max_size": "La photo de profil ne doit pas dépasser 5 Mo.",
+        "invalid_image": "Le fichier sélectionné n'est pas une image valide.",
+        "empty": "Le fichier sélectionné est vide.",
+        "invalid": "Le fichier envoyé est invalide.",
+        "max_length": "Le nom du fichier image est trop long."
+      },
+      "username": {
+        "max_length": "Assurez-vous que ce champ comporte au plus 150 caractères.",
+        "invalid": "Saisissez un nom d’utilisateur valide. Il ne peut contenir que des lettres, des nombres ou les caractères « @ », « . », « + », « - » et « _ ».",
+        "unique": "Ce pseudo est déjà utilisé."
+      }
+    },
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "picture": "Photo de profil",
+    "savePhoto": "Enregistrer la photo",
+    "signupSubtitle": "Rejoignez vos futurs road trips",
+    "signupTitle": "Créer un compte",
+    "title": "Profil",
+    "updatedAt": "Dernière mise à jour :",
+    "view": "Voir le profil",
+    "online": "En ligne",
+    "offline": "Hors ligne"
+  },
+  "pwa": {
+    "offline": "Hors ligne : certaines fonctions sont indisponibles"
+  },
+  "spending": {
+    "add": "Ajouter une dépense",
+    "categories": {
+      "lodging": "Hébergement",
+      "fuel": "Carburant",
+      "activities": "Activités",
+      "meals": "Repas",
+      "tolls": "Péages",
+      "other": "Autre"
+    },
+    "deletedWhileEditing": "Cette dépense a été supprimée par un autre voyageur.",
+    "edit": "Modifier la dépense",
+    "errors": {
+      "amountRequired": "Le montant doit être supérieur à 0.",
+      "traveler_not_participant": "Ce voyageur ne fait pas partie du voyage.",
+      "step_not_in_spending_travel": "Cette étape n'appartient pas à ce voyage.",
+      "idea_not_in_spending_travel": "Cette idée n'appartient pas à ce voyage.",
+      "step_idea_mismatch": "L'étape doit être celle de l'idée choisie.",
+      "shares_required": "Au moins un voyageur doit partager la dépense.",
+      "shares_mismatch_total": "Le total des parts doit être égal au montant.",
+      "spending_travel_change": "Une dépense ne peut pas changer de voyage."
+    },
+    "filters": {
+      "allCategories": "Toutes"
+    },
+    "form": {
+      "amount": "Montant",
+      "attachedTo": "Rattachement",
+      "category": "Catégorie",
+      "ideaLinked": "Liée à une idée",
+      "label": "Libellé de la dépense",
+      "labelPlaceholder": "Ex. : plein d'essence, ou choisis une idée ci-dessous",
+      "noIdea": "Aucune idée liée",
+      "optional": "optionnel",
+      "paidBy": "Payé par",
+      "perPerson_one": "{{count}} personne concernée · {{amount}} CHF",
+      "perPerson_other": "{{count}} personnes concernées · {{amount}} CHF chacune",
+      "sharedWith": "Réparti entre",
+      "step": "Étape",
+      "type": "Catégorie"
+    },
+    "left": "parti",
+    "page": {
+      "empty": "Aucune dépense pour ce voyage.",
+      "noMatch": "Aucune dépense ne correspond aux filtres sélectionnés."
+    },
+    "saveChanges": "Enregistrer les modifications",
+    "saving": "Enregistrement…",
+    "submitAdd": "Ajouter la dépense",
+    "wholeTravel": "Voyage entier",
+    "total": "Total du voyage",
+    "yourShare": "ta part : {{amount}} CHF",
+    "balances": "Soldes",
+    "settlements": "Remboursements",
+    "owesTo": "doit à"
+  },
+  "step": {
+    "nightToChoose": "Nuit du {{start}} au {{end}} · à choisir",
+    "noRoute": "Trajet impossible en voiture",
+    "unplannedNights_one": "{{count}} nuit sans étape",
+    "unplannedNights_other": "{{count}} nuits sans étape",
+    "actions": "Action",
+    "add": "Ajouter une étape",
+    "addExpense": "Ajouter une dépense",
+    "adding": "Ajout...",
+    "addLodging": "+ Proposer",
+    "addStep": "Ajouter l'étape",
+    "backToItinerary": "Retour à l'itinéraire",
+    "delete": "Supprimer l'étape",
+    "detail": "Détail d'étape",
+    "edit": "Modifier l'étape",
+    "errors": {
+      "placeNotFound": "Lieu introuvable, choisis-en un dans la liste.",
+      "routeFailed": "Impossible de calculer l'itinéraire.",
+      "step_before_travel": "L'étape ne peut pas commencer avant le début du voyage.",
+      "step_after_travel": "L'étape ne peut pas se terminer après la fin du voyage.",
+      "step_dates_overlap": "Les dates de cette étape chevauchent celles d'une autre étape.",
+      "step_has_spending": "Cette étape a des dépenses : déplace-les ou supprime-les d'abord."
+    },
+    "fromTo": "{{start}} → {{end}}",
+    "list": "Liste",
+    "lodgedRatio": "{{lodged}}/{{total}} hébergement",
+    "map": "Carte",
+    "noLodging": "Aucun hébergement n'est encore prévu",
+    "noNightHere": "je ne passe pas de nuit ici",
+    "noResults": "Aucun résultat",
+    "pinnedIdeas_one": "{{count}} idée épinglée",
+    "pinnedIdeas_other": "{{count}} idées épinglées",
+    "pinnedIdeas_zero": "Aucune idée épinglée",
+    "placeAndDates": "Lieu et dates",
+    "placePlaceholder": "Où vous arrêtez-vous ensuite ?",
+    "proposals_one": "Hébergement à choisir · {{count}} proposition",
+    "proposals_other": "Hébergement à choisir · {{count}} propositions",
+    "saveChanges": "Enregistrer les modifications",
+    "saving": "Modifications en cours",
+    "totalRoute": "TOTAL · {{duration}} DE ROUTE · {{distance}} KM"
+  },
+  "travel": {
+    "emptyText": "Crée ton premier road trip et invite tes amis !",
+    "emptyTitle": "Aucun voyage pour l'instant",
+    "finished": "Terminés",
+    "upcoming": "À venir",
+    "add": "Inviter",
+    "added": "Invité ✓",
+    "addTravel": "Ajouter un voyage",
+    "copied": "Copié ✓",
+    "copy": "Copier",
+    "copyInviteLink": "Copier le lien d'invitation",
+    "createMyTravel": "Créer mon voyage",
+    "createTravel": "Créer un voyage",
+    "creating": "Création...",
+    "editTravel": "Modifier le voyage",
+    "errors": {
+      "copyFailed": "Impossible de copier le lien.",
+      "datesRequired": "Sélectionne des dates avant de valider.",
+      "invalid_invitation_link": "Ce lien d'invitation est invalide.",
+      "loadFailed": "Impossible de charger le voyage.",
+      "notFound": "Aucun voyage trouvé.",
+      "sameDates": "Sélectionne une date de fin différente de la date de début.",
+      "titleRequired": "Indique un titre avant de valider.",
+      "not_friend": "Cette personne ne fait pas partie de tes amis.",
+      "invitation_refused": "Cette personne a refusé l'invitation.",
+      "not_travel_participant": "Vous devez être membre du voyage pour effectuer cette action.",
+      "steps_before_travel_start": "Des étapes commencent avant cette date : déplace-les d'abord.",
+      "steps_after_travel_end": "Des étapes se terminent après cette date : déplace-les d'abord."
+    },
+    "haveInviteLink": "J'ai un lien d'invitation",
+    "invitation": "INVITATION À REJOINDRE",
+    "inviteLink": "Lien d'invitation",
+    "inviteTravelers": "Invite tes voyageurs pour planifier le voyage : {{title}}",
+    "joinTravel": "Rejoindre le voyage",
+    "pendingInvitation": "En attente",
+    "refusedInvitation": "A refusé",
+    "notNow": "Pas maintenant",
+    "refuseInvitation": "Refuser l'invitation",
+    "kms": "{{count}} km",
+    "leave": "Quitter le voyage",
+    "manageTravelers": "Gérer les voyageurs",
+    "newTravel": "Nouveau voyage",
+    "noFriendMatch": "Aucun ami ne correspond",
+    "openTravel": "Ouvrir le voyage",
+    "searchFriend": "Ajouter un ami",
+    "searchFriendPlaceholder": "Pseudo ou prénom...",
+    "skipForNow": "Passer pour l'instant",
+    "status": {
+      "finished": "TERMINÉ",
+      "ongoing": "EN COURS",
+      "startsIn_one": "Dans {{count}} jour",
+      "startsIn_other": "Dans {{count}} jours"
+    },
+    "titleLabel": "Titre du voyage",
+    "titlePlaceholder": "Titre de mon voyage",
+    "travelCreated": "Voyage créé : {{title}}",
+    "travelersOnBoard_one": "{{count}} voyageur déjà à bord",
+    "travelersOnBoard_other": "{{count}} voyageurs déjà à bord"
+  },
+  "units": {
+    "nights_one": "{{count}} nuit",
+    "nights_other": "{{count}} nuits",
+    "nights_zero": "Pas de nuit",
+    "perNight": "par nuit",
+    "pricePerNight": "{{price}} CHF/nuit",
+    "steps_one": "{{count}} étape",
+    "steps_other": "{{count}} étapes"
+  },
+  "home": {
+    "tagline": "Road trip · entre amis",
+    "title": "Planifiez votre road trip,",
+    "titleHighlight": "ensemble.",
+    "subtitle": "Les étapes, les idées de chacun, les dépenses et la discussion : tout le voyage au même endroit, pour toute la bande.",
+    "signup": "Créer un compte",
+    "preview": {
+      "inDays": "Dans 10 jours",
+      "trip": "Road trip Suisse",
+      "tripInfo": "20 – 27 nov. · 7 nuits · 412 km",
+      "idea": "Chalet au bord du lac",
+      "settlement": "alee doit à chacha"
+    },
+    "featuresTitle": "Tout le voyage au même endroit",
+    "featuresSubtitle": "Fini les messages perdus, les captures d'écran et les comptes sur un bout de papier.",
+    "features": {
+      "itinerary": "Les étapes dans l'ordre de vos dates, le trajet en voiture sur la carte, et les nuits qui n'ont pas encore d'étape.",
+      "ideas": "Chacun épingle ses trouvailles, on vote d'un ❤️, puis on choisit l'hébergement de chaque nuit.",
+      "expenses": "Qui a payé quoi, la part de chacun et qui doit combien à qui, calculé pour vous.",
+      "chat": "Un fil par voyage, en direct, avec les messages non lus pour ne rien rater."
+    },
+    "stepsTitle": "Comment ça marche",
+    "steps": {
+      "create": {
+        "title": "Créez le voyage",
+        "text": "Un titre, des dates : votre road trip existe."
+      },
+      "invite": {
+        "title": "Invitez la bande",
+        "text": "Partagez le lien d'invitation, chacun rejoint en un clic."
+      },
+      "decide": {
+        "title": "Décidez ensemble",
+        "text": "Étapes, idées, votes et dépenses : tout le monde voit la même chose."
+      }
+    },
+    "ctaTitle": "Prêts à partir ?",
+    "ctaText": "Créez votre premier voyage en moins d'une minute.",
+    "project": "Projet ft_transcendence · 42"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "Cette page n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil",
+    "trips": "Retour à mes voyages"
+  }
+}

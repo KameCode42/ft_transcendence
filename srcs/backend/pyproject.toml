@@ -1,0 +1,6 @@
+# I001 = tri des imports
+# E402 = imports pas en haut du fichier
+
+[tool.ruff.lint.per-file-ignores]
+"config/asgi.py" = ["I001", "E402"]
+"*/migrations/*.py" = ["RUF012"]
